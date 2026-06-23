@@ -1,0 +1,6 @@
+{
+  "name": "Loveogram",
+  "description": "A premium social chatting app with Home Feed, Stories, Interactive Chats, and AI Features styled in beautiful Material 3 with offline-first Room persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
